@@ -1,0 +1,7 @@
+    1.buscar informacion 
+   2 .revisar la fuente
+  3 .confirma la noticia 
+ 4 .no compartir informacion falsa
+ 5 .navegar siempre con precaucion en el internet
+6 .no dentra en link 
+ 
